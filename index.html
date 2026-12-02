@@ -7,15 +7,15 @@
 <meta name="description" content="Cazadores del Cerro: ein Plausch-Fussballteam in Kuba. Bälle, Training und Trikots, unterstützt aus der Schweiz.">
 <meta property="og:title" content="Cazadores del Cerro">
 <meta property="og:description" content="Ein Plausch-Fussballteam in Kuba. Bälle, Training und Trikots, unterstützt aus der Schweiz.">
-<meta property="og:image" content="https://cazadoresdelcerro.com/img/foto-03.jpg">
+<meta property="og:image" content="https://cazadoresdelcerro.com/foto-03.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23000'/%3E%3Ctext x='50' y='70' font-family='Georgia' font-weight='900' font-size='56' text-anchor='middle' fill='%232F7DFF'%3EC%3C/text%3E%3C/svg%3E">
 <style>
-  @font-face{font-family:"Alfa Slab One";src:url("fonts/alfa-slab-one-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:block}
-  @font-face{font-family:"Figtree";src:url("fonts/figtree-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-  @font-face{font-family:"Figtree";src:url("fonts/figtree-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-  @font-face{font-family:"Figtree";src:url("fonts/figtree-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
-  @font-face{font-family:"Figtree";src:url("fonts/figtree-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+  @font-face{font-family:"Alfa Slab One";src:url("alfa-slab-one-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:block}
+  @font-face{font-family:"Figtree";src:url("figtree-latin-400-normal.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+  @font-face{font-family:"Figtree";src:url("figtree-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+  @font-face{font-family:"Figtree";src:url("figtree-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+  @font-face{font-family:"Figtree";src:url("figtree-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
 
   :root{
     --nacht:#050b1c;
@@ -341,7 +341,7 @@
         <p class="zitat" data-r style="--i:3" data-t="g_3">Aus ein paar Bällen ist ein Team geworden: die Cazadores del Cerro.</p>
       </div>
       <figure class="medium kipp" data-r="zoom" style="--i:2">
-        <img src="img/geschichte.jpg" alt="" data-t-alt="g_bild" width="1156" height="868">
+        <img src="geschichte.jpg" alt="" data-t-alt="g_bild" width="1156" height="868">
         <span class="glanz" aria-hidden="true"></span>
         <figcaption data-t="g_bild">Die Kinder, die alles ins Rollen gebracht haben</figcaption>
       </figure>
@@ -413,7 +413,7 @@
         <a class="knopf knopf--rand" href="#neuigkeiten" data-r style="--i:3" data-t="t_knopf">Zum nächsten Training</a>
       </div>
       <figure class="medium video-rahmen" data-r="zoom" style="--i:2">
-        <video id="training-video" muted loop playsinline preload="metadata" poster="img/training-poster.jpg" src="video/training.mp4" width="480" height="864"></video>
+        <video id="training-video" muted loop playsinline preload="metadata" poster="training-poster.jpg" src="training.mp4" width="480" height="864"></video>
         <button class="ton" type="button" id="ton" aria-pressed="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="welle-ton" d="M16 9.5a4 4 0 0 1 0 5M18.5 7a7.5 7.5 0 0 1 0 10" opacity=".35"/></svg>
           <span data-t="ton_an">Ton an</span>
@@ -481,7 +481,7 @@
         <div class="blase-meta"><span id="zeit">0:12</span><span data-t="k_von">Captain, Cazadores del Cerro</span></div>
         <p class="hinweis" id="audio-hinweis" hidden data-t="k_fehler">Die Sprachnachricht konnte nicht geladen werden.</p>
         <audio id="nachricht" preload="metadata">
-          <source src="audio/captain.mp3" type="audio/mpeg">
+          <source src="captain.mp3" type="audio/mpeg">
         </audio>
       </div>
       <div class="kurz" data-r style="--i:3">
@@ -821,8 +821,8 @@ en: {
     root.style.setProperty('--dauer', dauer + 'ms');
     liste.forEach(function(f, i){
       var fig = document.createElement('figure'); fig.className = 'bild';
-      var h = document.createElement('img'); h.className = 'hinten'; h.alt = ''; h.setAttribute('aria-hidden', 'true'); h.src = 'img/klein/' + f.src + '.jpg';
-      var v = document.createElement('img'); v.className = 'vorne'; v.src = 'img/' + f.src + '.jpg'; if(i > 1) v.loading = 'lazy';
+      var h = document.createElement('img'); h.className = 'hinten'; h.alt = ''; h.setAttribute('aria-hidden', 'true'); h.src = 'klein-' + f.src + '.jpg';
+      var v = document.createElement('img'); v.className = 'vorne'; v.src = f.src + '.jpg'; if(i > 1) v.loading = 'lazy';
       var c = document.createElement('figcaption');
       fig.appendChild(h); fig.appendChild(v); fig.appendChild(c);
       fig.addEventListener('click', function(){ if(!gezogen) oeffneGross(v.currentSrc || v.src, f[sprache] || f.de); });
@@ -838,7 +838,7 @@ en: {
     if(opt.daumen){
       liste.forEach(function(f, i){
         var b = document.createElement('button'); b.type = 'button';
-        var im = document.createElement('img'); im.alt = ''; im.loading = 'lazy'; im.src = 'img/klein/' + f.src + '.jpg';
+        var im = document.createElement('img'); im.alt = ''; im.loading = 'lazy'; im.src = 'klein-' + f.src + '.jpg';
         b.appendChild(im); b.addEventListener('click', function(){ zeige(i, true); });
         opt.daumen.appendChild(b); marken.push(b);
       });
